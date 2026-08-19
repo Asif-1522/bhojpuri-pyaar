@@ -1,0 +1,6 @@
+{
+  "name": "Bihari Pyaar - Nostalgic Love & Memories",
+  "description": "An immersive, cinematic, and deeply nostalgic single-page experience celebrating the soul, poetry, and timeless romance of Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

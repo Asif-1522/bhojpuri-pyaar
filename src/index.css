@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-hindi-display: 'Rozha One', serif;
+    --font-folk: 'Yatra One', cursive;
+    --font-script: 'Kalam', cursive;
+    --font-classical: 'Marcellus', Georgia, serif;
+    --font-decorative: 'Cinzel Decorative', cursive;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+.font-rozha {
+  font-family: var(--font-hindi-display), serif;
+}
+
+.font-yatra {
+  font-family: var(--font-folk), cursive;
+}
+
+.font-kalam {
+  font-family: var(--font-script), cursive;
+}
+
+.font-marcellus {
+  font-family: var(--font-classical), serif;
+}
+
+.font-cinzel {
+  font-family: var(--font-decorative), cursive;
+}
+
+.font-body {
+  font-family: var(--font-body), sans-serif;
+}
+
+/* Sleek Interface Theme Utilities */
+.sleek-dot-grid {
+  background-image: radial-gradient(#f27d26 0.6px, transparent 0.6px);
+  background-size: 24px 24px;
+}
+
+.sleek-radial-bg {
+  background: radial-gradient(circle at 50% 40%, #2a1b12 0%, #120b08 100%);
+}
+
+.sleek-glass {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.sleek-glass-card {
+  background: rgba(26, 17, 14, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(242, 125, 38, 0.2);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.sleek-glass-card:hover {
+  border-color: rgba(242, 125, 38, 0.45);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 20px rgba(242, 125, 38, 0.15);
+}
+
+.sleek-pill {
+  border: 1px solid rgba(242, 125, 38, 0.35);
+  background: rgba(242, 125, 38, 0.06);
+  color: #f27d26;
+}
+
+.sleek-glow {
+  box-shadow: 0 0 25px rgba(242, 125, 38, 0.35);
+}
+
+.sleek-glow-accent {
+  box-shadow: 0 0 15px #f27d26;
+}
+
+.paper-texture {
+  background-color: #fdf6e7;
+  background-image: radial-gradient(#d3b88c 0.75px, transparent 0.75px), radial-gradient(#d3b88c 0.75px, #fdf6e7 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+/* Audio Wave Animation */
+@keyframes equalizer {
+  0%, 100% { height: 4px; }
+  50% { height: 24px; }
+}
+
+.animate-equalizer-1 { animation: equalizer 0.8s ease-in-out infinite; }
+.animate-equalizer-2 { animation: equalizer 1.1s ease-in-out infinite 0.2s; }
+.animate-equalizer-3 { animation: equalizer 0.7s ease-in-out infinite 0.4s; }
+.animate-equalizer-4 { animation: equalizer 1.3s ease-in-out infinite 0.1s; }
+.animate-equalizer-5 { animation: equalizer 0.9s ease-in-out infinite 0.3s; }
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #120b08;
+}
+::-webkit-scrollbar-thumb {
+  background: #3d2417;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f27d26;
+}
+
+
